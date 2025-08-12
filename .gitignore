@@ -1,0 +1,10 @@
+yolov8n.pt
+yolov8s.pt
+yolov8x.pt
+env/
+*.pyc
+__pycache__/
+training/football-players-detection-1/
+
+runs/
+input_videos/
